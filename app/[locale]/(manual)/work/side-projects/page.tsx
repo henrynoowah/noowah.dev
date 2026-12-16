@@ -22,7 +22,7 @@ const SideProjectsPage: NextPageIntlayer = () => {
   const { locale } = useLocale();
   const { isOpen, setIsOpen } = useChatContext();
   const ui = c.ui;
-  const { contentBuilder: cb, formBuilder: fb, prVersioning: pr } = c.items;
+  const { contentBuilder: cb, formBuilder: fb, prVersioning: pr, spaType: st } = c.items;
   const email = raw(meta.email);
 
   const steps = [
@@ -30,6 +30,7 @@ const SideProjectsPage: NextPageIntlayer = () => {
     { id: 'content-builder', label: raw(ui.steps.contentBuilder) },
     { id: 'form-builder', label: raw(ui.steps.formBuilder) },
     { id: 'pr-versioning', label: raw(ui.steps.prVersioning) },
+    { id: 'spatype', label: raw(ui.steps.spaType) },
     { id: 'contact', label: raw(ui.steps.contact) },
   ];
 
@@ -140,8 +141,42 @@ const SideProjectsPage: NextPageIntlayer = () => {
         </div>
       </StepSection>
 
-      {/* 5 — Contact */}
-      <StepSection id="contact" n={5} title={ui.steps.contact}>
+      {/* 5 — SpaType */}
+      <StepSection id="spatype" n={5} title={st.title}>
+        <div className="grid gap-10 lg:grid-cols-9">
+          <div className="lg:col-span-5">
+            <p className="text-xl font-semibold">{st.kicker}</p>
+            <p className="mt-4 max-w-[62ch] text-lg leading-relaxed">{st.description}</p>
+          </div>
+          <div className="lg:col-span-4">
+            <h3 className="mb-3 text-sm font-bold">{ui.features}</h3>
+            <ul className="border-t-[length:var(--stroke)] border-ink">
+              {strings(st.features).map(f => (
+                <li
+                  key={f}
+                  className="border-b-[length:var(--stroke)] border-dashed border-ink py-2.5 text-base font-medium"
+                >
+                  {f}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <InkLink href={raw(st.website)} external variant="solid">
+            {ui.website}
+          </InkLink>
+          <InkLink href={raw(st.releases)} external>
+            {ui.releases}
+          </InkLink>
+          <InkLink href={raw(st.github)} external>
+            {ui.github}
+          </InkLink>
+        </div>
+      </StepSection>
+
+      {/* 6 — Contact */}
+      <StepSection id="contact" n={6} title={ui.steps.contact}>
         <div className="flex flex-wrap items-end justify-between gap-10">
           <div>
             <p className="balance text-3xl font-black leading-[1.05] tracking-tight md:text-5xl">
