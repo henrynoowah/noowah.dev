@@ -19,6 +19,7 @@ const sideProjectsContent: Dictionary = {
         contentBuilder: t({ en: 'content-builder', ko: 'content-builder' }),
         formBuilder: t({ en: 'Form Builder', ko: '폼 빌더' }),
         prVersioning: t({ en: 'node-pr-versioning', ko: 'node-pr-versioning' }),
+        spaType: 'SpaType',
         contact: t({ en: 'Contact', ko: '연락처' }),
       },
       lead: t({
@@ -43,6 +44,8 @@ const sideProjectsContent: Dictionary = {
       features: t({ en: 'What it does', ko: '주요 기능' }),
       demo: t({ en: 'Live demo', ko: '데모' }),
       github: 'GitHub',
+      website: t({ en: 'Website', ko: '웹사이트' }),
+      releases: t({ en: 'Download', ko: '다운로드' }),
       marketplace: t({ en: 'GitHub Marketplace', ko: 'GitHub Marketplace' }),
       listing: t({ en: 'awesome-shadcn-ui listing', ko: 'awesome-shadcn-ui 목록' }),
       caseStudy: t({
@@ -63,8 +66,8 @@ const sideProjectsContent: Dictionary = {
     },
 
     standfirst: t({
-      en: 'P/02 — build the tool that builds the thing. Three receipts.',
-      ko: 'P/02 — 만들 것을 만들어 주는 도구를 만든다. 세 가지 증거.',
+      en: 'P/02 — build the tool that builds the thing. Four receipts.',
+      ko: 'P/02 — 만들 것을 만들어 주는 도구를 만든다. 네 가지 증거.',
     }),
 
     items: {
@@ -135,6 +138,38 @@ const sideProjectsContent: Dictionary = {
         }),
         marketplace: 'https://github.com/marketplace/actions/node-pr-versioning',
         github: 'https://github.com/henrynoowah/node-pr-versioning',
+      },
+      spaType: {
+        title: 'SpaType',
+        kicker: t({
+          en: 'macOS menu bar app for text typed in the wrong input source',
+          ko: '잘못된 입력 소스로 친 글을 고쳐 주는 macOS 메뉴 막대 앱',
+        }),
+        description: t({
+          en: 'SpaType notices text that only makes sense in another of your enabled input sources and shows the fix next to the caret. Press Tab and it deletes what you typed, switches the input source, and replays the same keys. Any pair works: en↔ko, en↔ja, en↔ru and more. The name is the most common Korean slip: type 넴 with the keyboard still in English and you get "spa".',
+          ko: 'SpaType은 활성화된 다른 입력 소스에서만 말이 되는 글을 알아채고, 캐럿 옆에 고친 결과를 보여 줍니다. Tab을 누르면 입력한 글을 지우고 입력 소스를 바꾼 뒤 같은 키를 다시 입력합니다. 영↔한, 영↔일, 영↔러 등 어떤 조합이든 동작합니다. 이름은 가장 흔한 실수에서 왔습니다. 영문 자판 그대로 "넴"을 치면 "spa"가 됩니다.',
+        }),
+        features: t({
+          en: [
+            'Fixes whole sentences in one go',
+            'Auto-converts long wrong-source runs',
+            'Typo fixing with the spell checker or on-device Apple Intelligence',
+            'Fixes text you select after the fact',
+            'On-device: nothing typed is stored or sent',
+            'Windows tray build for the Microsoft Korean and Japanese IMEs',
+          ],
+          ko: [
+            '문장 전체를 한 번에 수정',
+            '길게 잘못 친 글은 자동 변환',
+            '맞춤법 검사기 또는 온디바이스 Apple Intelligence로 오타 수정',
+            '이미 입력한 글을 선택해서 수정',
+            '온디바이스: 입력 내용을 저장하거나 전송하지 않음',
+            'Microsoft 한국어·일본어 IME용 Windows 트레이 앱',
+          ],
+        }),
+        website: 'https://henrynoowah.github.io/SpaType/',
+        releases: 'https://github.com/henrynoowah/SpaType/releases/latest',
+        github: 'https://github.com/henrynoowah/SpaType',
       },
     },
   },

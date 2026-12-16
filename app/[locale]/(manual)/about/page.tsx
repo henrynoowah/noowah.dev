@@ -355,7 +355,8 @@ const AboutPage: NextPageIntlayer = () => {
                 {side.items.contentBuilder.origin}
               </p>
               <p className="mt-3 text-sm font-medium">
-                {side.items.formBuilder.title} · {side.items.prVersioning.title}
+                {side.items.formBuilder.title} · {side.items.prVersioning.title} ·{' '}
+                {side.items.spaType.title}
               </p>
             </div>
             <div className="md:col-span-3 md:justify-self-end">
