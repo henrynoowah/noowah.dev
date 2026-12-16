@@ -277,6 +277,11 @@ const AboutPage: NextPageIntlayer = () => {
           <p className="mt-4 max-w-[62ch] text-lg leading-relaxed">
             {c.practice.synolink.deck} <strong className="font-bold">{c.practice.synolink.role}</strong>
           </p>
+          <div className="mt-4">
+            <InkLink href={raw(c.practice.synolink.href)} external>
+              {raw(ui.visit).replace('{name}', 'synolink.ai')}
+            </InkLink>
+          </div>
           <div className="mt-8 grid items-start gap-10 lg:grid-cols-9">
             <figure className="lg:sticky lg:top-24 lg:col-span-4">
               <SuiteDrawing

@@ -191,8 +191,8 @@ const aboutContent: Dictionary = {
           year: t({ en: 'Now', ko: '현재' }),
           place: 'Synolink',
           title: t({
-            en: 'Planning a product line',
-            ko: '제품 라인 기획',
+            en: 'Product owner, Synolink',
+            ko: 'Synolink PO',
           }),
           body: t({
             en: 'Product owner for synolink.ai — three products, one modular suite. The largest thing I have been responsible for, and the first where I get to set the direction.',
@@ -346,6 +346,7 @@ const aboutContent: Dictionary = {
             // No href while unlaunched: omitting it keeps the bot from handing
             // visitors a URL that does not resolve.
             status: t({ en: 'In development', ko: '개발 중' }),
+            role: t({ en: 'Product planning (PO)', ko: '기획 참여 (PO)' }),
           },
         },
       },
